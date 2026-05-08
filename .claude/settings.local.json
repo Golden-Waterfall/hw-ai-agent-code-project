@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(D:/python_programe/code-with-ai-contest-main/code-with-ai-contest-main/venv/Scripts/pip install *)",
+      "Bash(\"D:/python_programe/code-with-ai-contest-main/code-with-ai-contest-main/venv/Scripts/python\" -c \"import streamlit, pandas, pydeck; print\\('All imports successful'\\)\")"
+    ]
+  }
+}
